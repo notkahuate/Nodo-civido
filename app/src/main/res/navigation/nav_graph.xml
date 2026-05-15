@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.nodocivico.app.ui.SplashFragment"
+        android:label="@string/app_name"
+        tools:layout="@layout/fragment_splash"/>
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.nodocivico.app.ui.LoginFragment"
+        android:label="@string/title_login"
+        tools:layout="@layout/fragment_login"/>
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.nodocivico.app.ui.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home"/>
+    <fragment
+        android:id="@+id/reportListFragment"
+        android:name="com.nodocivico.app.ui.ReportListFragment"
+        android:label="@string/title_reports"
+        tools:layout="@layout/fragment_reportlist"/>
+    <fragment
+        android:id="@+id/createReportFragment"
+        android:name="com.nodocivico.app.ui.CreateReportFragment"
+        android:label="@string/title_new"
+        tools:layout="@layout/fragment_createreport"/>
+</navigation>
