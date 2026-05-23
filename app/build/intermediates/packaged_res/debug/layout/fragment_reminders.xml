@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/title_reminders"
+        android:textColor="@color/text_main"
+        android:textSize="22sp"
+        android:textStyle="bold"/>
+
+    <LinearLayout
+        style="@style/Panel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:orientation="vertical">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Título del recordatorio" android:textStyle="bold" android:textColor="@color/text_main"/>
+        <EditText
+            android:id="@+id/inputReminder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_field"
+            android:padding="12dp"
+            android:layout_marginTop="6dp"
+            android:hint="Ej. Revisar fuga del bloque B"
+            android:inputType="text"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Minutos hasta el aviso" android:textStyle="bold" android:textColor="@color/text_main"
+            android:layout_marginTop="14dp"/>
+        <EditText
+            android:id="@+id/inputMinutes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_field"
+            android:padding="12dp"
+            android:layout_marginTop="6dp"
+            android:hint="15"
+            android:inputType="number"/>
+
+        <Button
+            android:id="@+id/btnAddReminder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_btn_primary"
+            android:text="Programar"
+            android:textColor="@color/white"
+            android:textAllCaps="false"/>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerReminders"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="14dp"/>
+</LinearLayout>

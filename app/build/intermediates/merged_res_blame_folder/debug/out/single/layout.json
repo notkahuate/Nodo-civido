@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.nodocivico.app-mergeDebugResources-46:/layout/fragment_settings.xml",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-mergeDebugResources-46:/layout/fragment_createreport.xml",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_createreport.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-mergeDebugResources-46:/layout/item_report.xml",
+        "source": "com.nodocivico.app-main-49:/layout/item_report.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-mergeDebugResources-46:/layout/fragment_editreport.xml",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_editreport.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-mergeDebugResources-46:/layout/fragment_splash.xml",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-mergeDebugResources-46:/layout/fragment_home.xml",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-mergeDebugResources-46:/layout/activity_main.xml",
+        "source": "com.nodocivico.app-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-mergeDebugResources-46:/layout/fragment_reportlist.xml",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_reportlist.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-mergeDebugResources-46:/layout/fragment_reportdetail.xml",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_reportdetail.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-mergeDebugResources-46:/layout/fragment_reminders.xml",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_reminders.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-mergeDebugResources-46:/layout/fragment_login.xml",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-mergeDebugResources-46:/layout/item_reminder.xml",
+        "source": "com.nodocivico.app-main-49:/layout/item_reminder.xml"
+    }
+]

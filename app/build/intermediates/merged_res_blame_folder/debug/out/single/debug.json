@@ -1,0 +1,102 @@
+[
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_bg_icon_circle.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/bg_icon_circle.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_fragment_splash.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_fragment_reminders.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_reminders.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_fragment_createreport.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_createreport.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_bg_chip_warning.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/bg_chip_warning.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_activity_main.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_fragment_settings.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_fragment_home.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_item_reminder.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/item_reminder.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.nodocivico.app-main-49:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_fragment_login.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_bg_btn_soft.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/bg_btn_soft.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_bg_chip_primary.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/bg_chip_primary.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_fragment_editreport.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_editreport.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_bg_chip_success.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/bg_chip_success.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_bg_field.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/bg_field.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_fragment_reportlist.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_reportlist.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_bg_btn_primary.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/bg_btn_primary.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.nodocivico.app-main-49:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_item_report.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/item_report.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_bg_hero.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/bg_hero.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/navigation_nav_graph.xml.flat",
+        "source": "com.nodocivico.app-main-49:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_bg_panel.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/bg_panel.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_fragment_reportdetail.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_reportdetail.xml"
+    }
+]
