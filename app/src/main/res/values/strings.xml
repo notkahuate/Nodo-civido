@@ -2,7 +2,6 @@
 <resources>
     <string name="app_name">Nodo Cívico</string>
     <string name="app_tagline">Reportes vecinales y seguimiento comunitario</string>
-    <string name="version_label">Versión 0.2</string>
     <string name="title_home">Inicio</string>
     <string name="title_reports">Reportes</string>
     <string name="title_new">Nuevo reporte</string>

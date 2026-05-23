@@ -40,23 +40,7 @@ public class CreateReportFragment extends Fragment {
             String d = desc.getText().toString().trim();
             if (title.isEmpty()) { titleInput.setError("Obligatorio"); return; }
             if (d.isEmpty()) { desc.setError("Obligatorio"); return; }
-
-            com.nodocivico.app.data.Report r = new com.nodocivico.app.data.Report();
-            r.title = title;
-            r.description = d;
-            r.category = (String) cat.getSelectedItem();
-            r.priority = (String) prio.getSelectedItem();
-            r.location = location.getText().toString().trim();
-            r.status = "OPEN";
-            r.createdAt = System.currentTimeMillis();
-            r.synced = false;
-            new Thread(() -> {
-                new com.nodocivico.app.data.ReportRepository(requireContext()).insert(r);
-                requireActivity().runOnUiThread(() -> {
-                    android.widget.Toast.makeText(getContext(), "Reporte guardado", android.widget.Toast.LENGTH_SHORT).show();
                     NavHostFragment.findNavController(this).popBackStack();
                 });
-            }).start();
-        });
     }
 }

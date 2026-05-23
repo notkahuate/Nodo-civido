@@ -30,24 +30,4 @@
         android:name="com.nodocivico.app.ui.CreateReportFragment"
         android:label="@string/title_new"
         tools:layout="@layout/fragment_createreport"/>
-    <fragment
-        android:id="@+id/reportDetailFragment"
-        android:name="com.nodocivico.app.ui.ReportDetailFragment"
-        android:label="@string/title_detail"
-        tools:layout="@layout/fragment_reportdetail"/>
-    <fragment
-        android:id="@+id/editReportFragment"
-        android:name="com.nodocivico.app.ui.EditReportFragment"
-        android:label="@string/title_edit"
-        tools:layout="@layout/fragment_editreport"/>
-    <fragment
-        android:id="@+id/settingsFragment"
-        android:name="com.nodocivico.app.ui.SettingsFragment"
-        android:label="@string/title_settings"
-        tools:layout="@layout/fragment_settings"/>
-    <fragment
-        android:id="@+id/remindersFragment"
-        android:name="com.nodocivico.app.ui.RemindersFragment"
-        android:label="@string/title_reminders"
-        tools:layout="@layout/fragment_reminders"/>
 </navigation>

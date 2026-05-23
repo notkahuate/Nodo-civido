@@ -21,20 +21,7 @@ public class HomeFragment extends Fragment {
             NavHostFragment.findNavController(this).navigate(R.id.createReportFragment));
         v.findViewById(R.id.btnList).setOnClickListener(view ->
             NavHostFragment.findNavController(this).navigate(R.id.reportListFragment));
-        v.findViewById(R.id.btnRecordatorios).setOnClickListener(view ->
-            NavHostFragment.findNavController(this).navigate(R.id.remindersFragment));
 
-        com.nodocivico.app.data.ReportRepository repo = new com.nodocivico.app.data.ReportRepository(requireContext());
-        new Thread(() -> {
-            int total = repo.count();
-            int pending = repo.countByStatus("OPEN") + repo.countByStatus("IN_PROGRESS");
-            int closed = repo.countByStatus("CLOSED");
-            requireActivity().runOnUiThread(() -> {
-                ((android.widget.TextView)v.findViewById(R.id.statTotal)).setText(String.valueOf(total));
-                ((android.widget.TextView)v.findViewById(R.id.statPending)).setText(String.valueOf(pending));
-                ((android.widget.TextView)v.findViewById(R.id.statClosed)).setText(String.valueOf(closed));
-            });
-        }).start();
 
     }
 }
