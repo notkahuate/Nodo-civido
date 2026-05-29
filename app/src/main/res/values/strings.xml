@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nodo Cívico</string>
+    <string name="app_tagline">Reportes vecinales y seguimiento comunitario</string>
+    <string name="version_label">Versión 0.3</string>
+    <string name="title_home">Inicio</string>
+    <string name="title_reports">Reportes</string>
+    <string name="title_new">Nuevo reporte</string>
+    <string name="title_detail">Detalle</string>
+    <string name="title_edit">Editar reporte</string>
+    <string name="title_reminders">Recordatorios</string>
+    <string name="title_zone">Zona</string>
+    <string name="title_sync">Sincronización</string>
+    <string name="title_profile">Perfil</string>
+    <string name="title_settings">Preferencias</string>
+    <string name="title_login">Identificación</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_save_offline">Guardar offline</string>
+    <string name="action_sync">Sincronizar</string>
+    <string name="action_new_report">+ Nuevo reporte</string>
+    <string name="action_login">Continuar</string>
+    <string name="status_open">Abierto</string>
+    <string name="status_progress">En proceso</string>
+    <string name="status_closed">Cerrado</string>
+    <string name="empty_reports">Aún no hay reportes registrados.</string>
+    <string name="error_required">Este campo es obligatorio</string>
+</resources>
